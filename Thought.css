@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(110, 148, 188);
+    text-align: center;
+}
+button{
+    color: whitesmoke;
+    background-color: darkblue;
+}
+p{
+    color: black;
+}
